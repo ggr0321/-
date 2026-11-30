@@ -1,0 +1,29 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="res://scripts/r17_native_ui.gd" id="1"]
+[ext_resource type="Theme" path="res://assets/r38/royal_ui.tres" id="2"]
+[node name="RoyalUI" type="Control"]
+layout_mode = 0
+offset_right = 1600.0
+offset_bottom = 900.0
+mouse_filter = 2
+theme = ExtResource("2")
+script = ExtResource("1")
+
+[node name="Menu" type="Control" parent="."]
+layout_mode = 0
+offset_right = 1600.0
+offset_bottom = 900.0
+mouse_filter = 2
+
+[node name="HUD" type="Control" parent="."]
+layout_mode = 0
+offset_right = 1600.0
+offset_bottom = 900.0
+mouse_filter = 2
+
+[node name="Popup" type="Control" parent="."]
+layout_mode = 0
+offset_right = 1600.0
+offset_bottom = 900.0
+mouse_filter = 2
+

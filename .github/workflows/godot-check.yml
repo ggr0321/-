@@ -1,0 +1,109 @@
+name: Godot checks and Windows build
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main, master ]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  headless:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      GODOT: Godot_v4.3-stable_linux.x86_64
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare project artwork
+        run: python3 tools/prepare_project.py
+      - name: Install Godot 4.3
+        run: |
+          set -euo pipefail
+          curl -fL --retry 3 -o /tmp/godot.zip "https://github.com/godotengine/godot/releases/download/4.3-stable/${GODOT}.zip"
+          unzip -q /tmp/godot.zip -d /tmp/godot
+          chmod +x "/tmp/godot/$GODOT"
+          echo '/tmp/godot' >> "$GITHUB_PATH"
+      - name: Import, launch and regression tests
+        run: |
+          set -euo pipefail
+          mkdir -p ci-logs
+          check() {
+            local label="$1"
+            shift
+            timeout 900 "$GODOT" --headless --path . "$@" 2>&1 | tee "ci-logs/${label}.log"
+            if grep -E 'SCRIPT ERROR|Parse Error|Failed loading resource|ERROR:' "ci-logs/${label}.log"; then return 1; fi
+          }
+          check import --editor --import
+          check boot --quit-after 120
+          for test in r32_mythic r33_academy r35_siege_chapters r36_visual r37_mythic_theatre r38_crown r38_board; do
+            check "$test" --script "res://tests/${test}_smoke.gd"
+          done
+      - name: Package ready-to-open project
+        run: |
+          mkdir -p dist
+          zip -q -r dist/ChessInfinity_R38_Godot.zip project.godot export_presets.cfg scripts scenes tests assets README.md -x '*.import' '*.uid'
+      - name: Save ready-to-open project
+        uses: actions/upload-artifact@v4
+        with:
+          name: ChessInfinity-R38-Godot
+          path: dist/ChessInfinity_R38_Godot.zip
+      - name: Export Windows x64
+        if: success()
+        run: |
+          set -euo pipefail
+          curl -fL --retry 3 -o /tmp/templates.tpz https://github.com/godotengine/godot/releases/download/4.3-stable/Godot_v4.3-stable_export_templates.tpz
+          template_dir="$HOME/.local/share/godot/export_templates/4.3.stable"
+          mkdir -p "$template_dir" dist
+          unzip -q -j /tmp/templates.tpz templates/windows_release_x86_64.exe templates/windows_debug_x86_64.exe -d "$template_dir"
+          "$GODOT" --headless --path . --export-release 'Windows Full Edition' dist/ChessInfinity_R38.exe 2>&1 | tee ci-logs/windows-export.log
+          if grep -E 'SCRIPT ERROR|ERROR:' ci-logs/windows-export.log; then exit 1; fi
+          test -s dist/ChessInfinity_R38.exe
+          file dist/ChessInfinity_R38.exe | grep 'PE32+'
+      - name: Save Windows build
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ChessInfinity-R38-Windows-x64
+          path: dist/ChessInfinity_R38.exe
+          if-no-files-found: error
+      - name: Capture the menu, codex, board, summon and battle in Godot
+        run: |
+          if [ -z "$(fc-list :lang=ko | head -n 1)" ]; then
+            sudo apt-get update -qq
+            sudo apt-get install -y fonts-noto-cjk
+          fi
+          timeout 120 xvfb-run -a "$GODOT" --audio-driver Dummy --path . --script res://tests/r38_capture.gd 2>&1 | tee ci-logs/screens.log
+          if grep -E 'SCRIPT ERROR|Parse Error|Failed loading resource|ERROR:' ci-logs/screens.log; then exit 1; fi
+          test "$(ls dist/screens/*.png | wc -l)" -eq 5
+      - name: Save screenshots
+        uses: actions/upload-artifact@v4
+        with:
+          name: ChessInfinity-R38-Screens
+          path: dist/screens/
+      - name: Save logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: godot-check-logs
+          path: ci-logs/
+
+
+  windows-smoke:
+    needs: headless
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: ChessInfinity-R38-Windows-x64
+          path: game
+      - name: Boot the exported Windows game
+        shell: pwsh
+        run: |
+          $log = Join-Path $env:RUNNER_TEMP 'chess-r38-boot.log'
+          $process = Start-Process -FilePath '.\game\ChessInfinity_R38.exe' -ArgumentList @('--headless','--quit-after','90','--log-file', $log) -PassThru
+          if (-not $process.WaitForExit(120000)) { $process.Kill(); throw 'Game did not exit after boot' }
+          if ($process.ExitCode -ne 0) { throw "Game exited with code $($process.ExitCode)" }
+          $output = Get-Content -LiteralPath $log -Raw
+          Write-Host $output
+          if ($output -notmatch 'Godot Engine' -or $output -match 'SCRIPT ERROR|Parse Error|Failed loading resource|ERROR:') { throw 'Game boot log contains errors' }

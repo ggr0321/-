@@ -1,0 +1,20 @@
+.godot/
+.import/
+*.tmp
+*.log
+ci-logs/
+dist/
+
+# Artwork materialized from game-art for Godot.
+assets/audio/*.wav
+assets/r27/*.png
+assets/r28/*.png
+assets/r31/*.png
+assets/r32/*.png
+assets/r34/*.png
+assets/r36/*.png
+assets/r37/*.png
+assets/r38/enemies/*.png
+art_source/r38/*.png
+*.import
+*.gd.uid

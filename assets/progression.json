@@ -1,0 +1,3218 @@
+{
+  "jobs": [
+    {
+      "t": "P",
+      "id": "vanguard",
+      "name": "선봉대장",
+      "role": "근접 · 균형형",
+      "metric": "kills",
+      "goal": 12,
+      "atk": 1.2,
+      "hp": 1.1,
+      "armor": 5,
+      "rate": 1.0,
+      "move": 1.0,
+      "crit": 0.05,
+      "dodge": 0.03,
+      "effect": "cleave",
+      "desc": "스킬 대상 +2"
+    },
+    {
+      "t": "P",
+      "id": "sentinel",
+      "name": "철벽 보병",
+      "role": "근접 · 탱커",
+      "metric": "chain",
+      "goal": 3,
+      "atk": 0.85,
+      "hp": 1.55,
+      "armor": 20,
+      "rate": 0.9,
+      "move": 0.9,
+      "crit": 0,
+      "dodge": 0.02,
+      "effect": "guard",
+      "desc": "전선 보호막 3틱"
+    },
+    {
+      "t": "P",
+      "id": "duelist",
+      "name": "검투사",
+      "role": "근접 · 치명타",
+      "metric": "wave",
+      "goal": 5,
+      "atk": 1.25,
+      "hp": 0.95,
+      "armor": 0,
+      "rate": 1.3,
+      "move": 1.15,
+      "crit": 0.15,
+      "dodge": 0.08,
+      "effect": "cleave",
+      "desc": "스킬 대상 +2"
+    },
+    {
+      "t": "R",
+      "id": "sniper",
+      "name": "왕실 저격수",
+      "role": "원거리 · 관통",
+      "metric": "kills",
+      "goal": 15,
+      "atk": 1.4,
+      "hp": 0.85,
+      "armor": 0,
+      "rate": 0.75,
+      "move": 1.0,
+      "crit": 0.12,
+      "dodge": 0,
+      "effect": "pierce",
+      "desc": "스킬 피해 +15% · 관통 +220"
+    },
+    {
+      "t": "R",
+      "id": "artillery",
+      "name": "공성 포병",
+      "role": "원거리 · 범위",
+      "metric": "chain",
+      "goal": 3,
+      "atk": 1.2,
+      "hp": 1.1,
+      "armor": 5,
+      "rate": 0.85,
+      "move": 0.8,
+      "crit": 0,
+      "dodge": 0,
+      "effect": "cleave",
+      "desc": "스킬 대상 +2"
+    },
+    {
+      "t": "R",
+      "id": "engineer",
+      "name": "성벽 기술자",
+      "role": "원거리 · 방벽",
+      "metric": "wave",
+      "goal": 7,
+      "atk": 0.9,
+      "hp": 1.3,
+      "armor": 10,
+      "rate": 1.0,
+      "move": 1.0,
+      "crit": 0,
+      "dodge": 0,
+      "effect": "guard",
+      "desc": "전선 보호막 3틱"
+    },
+    {
+      "t": "B",
+      "id": "cleric",
+      "name": "빛의 치유사",
+      "role": "원거리 · 치유",
+      "metric": "casts",
+      "goal": 8,
+      "atk": 0.85,
+      "hp": 1.2,
+      "armor": 5,
+      "rate": 1.0,
+      "move": 1.0,
+      "crit": 0,
+      "dodge": 0,
+      "effect": "heal",
+      "desc": "같은 전선 아군 회복"
+    },
+    {
+      "t": "B",
+      "id": "frost",
+      "name": "서리 현자",
+      "role": "원거리 · 빙결",
+      "metric": "chain",
+      "goal": 3,
+      "atk": 1.1,
+      "hp": 1.0,
+      "armor": 0,
+      "rate": 1.0,
+      "move": 1.0,
+      "crit": 0,
+      "dodge": 0,
+      "effect": "freeze",
+      "desc": "최대 3명 빙결 2틱"
+    },
+    {
+      "t": "B",
+      "id": "archmage",
+      "name": "대마도사",
+      "role": "원거리 · 광역",
+      "metric": "wave",
+      "goal": 8,
+      "atk": 1.4,
+      "hp": 0.9,
+      "armor": 0,
+      "rate": 0.9,
+      "move": 1.0,
+      "crit": 0.05,
+      "dodge": 0,
+      "effect": "cleave",
+      "desc": "스킬 대상 +2"
+    },
+    {
+      "t": "N",
+      "id": "assassin",
+      "name": "그림자 암살자",
+      "role": "근접 · 회피/치명타",
+      "metric": "kills",
+      "goal": 18,
+      "atk": 1.3,
+      "hp": 0.85,
+      "armor": 0,
+      "rate": 1.5,
+      "move": 1.5,
+      "crit": 0.22,
+      "dodge": 0.16,
+      "effect": "pierce",
+      "desc": "스킬 피해 +15% · 관통 +220"
+    },
+    {
+      "t": "N",
+      "id": "dragonknight",
+      "name": "용기사",
+      "role": "근접 · 화염",
+      "metric": "chain",
+      "goal": 3,
+      "atk": 1.25,
+      "hp": 1.2,
+      "armor": 8,
+      "rate": 1.0,
+      "move": 1.15,
+      "crit": 0.05,
+      "dodge": 0.04,
+      "effect": "cleave",
+      "desc": "스킬 대상 +2 · 궁극기 드래곤 1마리"
+    },
+    {
+      "t": "N",
+      "id": "paladin",
+      "name": "빛의 성기사",
+      "role": "근접 · 치유",
+      "metric": "wave",
+      "goal": 6,
+      "atk": 1.0,
+      "hp": 1.4,
+      "armor": 15,
+      "rate": 0.9,
+      "move": 1.0,
+      "crit": 0,
+      "dodge": 0.03,
+      "effect": "heal",
+      "desc": "같은 전선 아군 회복"
+    },
+    {
+      "t": "Q",
+      "id": "starwitch",
+      "name": "별빛 대마녀",
+      "role": "원거리 · 폭발",
+      "metric": "casts",
+      "goal": 10,
+      "atk": 1.3,
+      "hp": 0.9,
+      "armor": 0,
+      "rate": 1.0,
+      "move": 1.0,
+      "crit": 0.08,
+      "dodge": 0,
+      "effect": "cleave",
+      "desc": "스킬 대상 +2"
+    },
+    {
+      "t": "Q",
+      "id": "oracle",
+      "name": "시간의 예언자",
+      "role": "원거리 · 빙결",
+      "metric": "chain",
+      "goal": 3,
+      "atk": 1.05,
+      "hp": 1.1,
+      "armor": 0,
+      "rate": 1.15,
+      "move": 1.0,
+      "crit": 0,
+      "dodge": 0.05,
+      "effect": "freeze",
+      "desc": "최대 3명 빙결 2틱"
+    },
+    {
+      "t": "Q",
+      "id": "empress",
+      "name": "별의 대여왕",
+      "role": "원거리 · 관통",
+      "metric": "wave",
+      "goal": 10,
+      "atk": 1.45,
+      "hp": 1.0,
+      "armor": 5,
+      "rate": 0.9,
+      "move": 1.0,
+      "crit": 0.12,
+      "dodge": 0,
+      "effect": "pierce",
+      "desc": "스킬 피해 +15% · 관통 +220"
+    },
+    {
+      "t": "K",
+      "id": "guardian",
+      "name": "왕국의 방패",
+      "role": "근접 · 탱커",
+      "metric": "chain",
+      "goal": 3,
+      "atk": 0.85,
+      "hp": 1.65,
+      "armor": 25,
+      "rate": 0.8,
+      "move": 0.85,
+      "crit": 0,
+      "dodge": 0,
+      "effect": "guard",
+      "desc": "전선 보호막 3틱"
+    },
+    {
+      "t": "K",
+      "id": "warlord",
+      "name": "전쟁 군주",
+      "role": "근접 · 광역",
+      "metric": "kills",
+      "goal": 15,
+      "atk": 1.45,
+      "hp": 1.1,
+      "armor": 8,
+      "rate": 1.1,
+      "move": 1.0,
+      "crit": 0.1,
+      "dodge": 0,
+      "effect": "cleave",
+      "desc": "스킬 대상 +2"
+    },
+    {
+      "t": "K",
+      "id": "sacredking",
+      "name": "신성 군주",
+      "role": "근접 · 치유",
+      "metric": "casts",
+      "goal": 8,
+      "atk": 1.0,
+      "hp": 1.4,
+      "armor": 15,
+      "rate": 1.0,
+      "move": 1.0,
+      "crit": 0,
+      "dodge": 0.03,
+      "effect": "heal",
+      "desc": "같은 전선 아군 회복"
+    }
+  ],
+  "base": {
+    "P": {
+      "rate": 1.05,
+      "move": 0.13,
+      "range": 0.105,
+      "crit": 0.05,
+      "dodge": 0.04
+    },
+    "R": {
+      "rate": 0.85,
+      "move": 0.075,
+      "range": 0.65,
+      "crit": 0.08,
+      "dodge": 0.02
+    },
+    "B": {
+      "rate": 1.0,
+      "move": 0.075,
+      "range": 0.6,
+      "crit": 0.05,
+      "dodge": 0.04
+    },
+    "N": {
+      "rate": 1.35,
+      "move": 0.19,
+      "range": 0.12,
+      "crit": 0.12,
+      "dodge": 0.1
+    },
+    "Q": {
+      "rate": 1.0,
+      "move": 0.075,
+      "range": 0.72,
+      "crit": 0.08,
+      "dodge": 0.04
+    },
+    "K": {
+      "rate": 0.8,
+      "move": 0.095,
+      "range": 0.115,
+      "crit": 0.04,
+      "dodge": 0.02
+    }
+  },
+  "same": {
+    "P": {
+      "name": "황금 병참",
+      "effect": "gold",
+      "value": 0.15,
+      "desc": "골드 생산 +15%"
+    },
+    "R": {
+      "name": "강철 포대",
+      "effect": "pierce",
+      "value": 12,
+      "desc": "병사 방어 관통 +120"
+    },
+    "B": {
+      "name": "마력의 성가",
+      "effect": "discount",
+      "value": 1,
+      "desc": "스킬 마나 비용 -1 (최소 1)"
+    },
+    "N": {
+      "name": "질풍 기사단",
+      "effect": "crit",
+      "value": 0.15,
+      "desc": "병사 치명타 +15%p"
+    },
+    "Q": {
+      "name": "여왕의 삼중주",
+      "effect": "spell",
+      "value": 0.3,
+      "desc": "병사 스킬 피해 +30%"
+    },
+    "K": {
+      "name": "왕의 결계",
+      "effect": "guard",
+      "value": 0.15,
+      "desc": "성벽 받는 피해 -15%"
+    }
+  },
+  "mixed": [
+    {
+      "key": "BBK",
+      "name": "별빛·별빛·신성의 서약",
+      "effect": "mana",
+      "value": 0.1,
+      "desc": "마나 생산 +10%"
+    },
+    {
+      "key": "BBN",
+      "name": "별빛·별빛·폭풍의 서약",
+      "effect": "mana",
+      "value": 0.1,
+      "desc": "마나 생산 +10%"
+    },
+    {
+      "key": "BBP",
+      "name": "별빛·별빛·황금의 서약",
+      "effect": "mana",
+      "value": 0.1,
+      "desc": "마나 생산 +10%"
+    },
+    {
+      "key": "BBQ",
+      "name": "별빛·별빛·왕실의 서약",
+      "effect": "mana",
+      "value": 0.1,
+      "desc": "마나 생산 +10%"
+    },
+    {
+      "key": "BBR",
+      "name": "별빛·별빛·강철의 서약",
+      "effect": "mana",
+      "value": 0.1,
+      "desc": "마나 생산 +10%"
+    },
+    {
+      "key": "BKK",
+      "name": "별빛·신성·신성의 서약",
+      "effect": "guard",
+      "value": 0.07,
+      "desc": "성벽 피해 -7%"
+    },
+    {
+      "key": "BKN",
+      "name": "별빛·신성·폭풍의 서약",
+      "effect": "gold",
+      "value": 0.1,
+      "desc": "골드 생산 +10%"
+    },
+    {
+      "key": "BKP",
+      "name": "별빛·신성·황금의 서약",
+      "effect": "discount",
+      "value": 1,
+      "desc": "스킬 마나 비용 -1"
+    },
+    {
+      "key": "BKQ",
+      "name": "별빛·신성·왕실의 서약",
+      "effect": "guard",
+      "value": 0.07,
+      "desc": "성벽 피해 -7%"
+    },
+    {
+      "key": "BKR",
+      "name": "별빛·신성·강철의 서약",
+      "effect": "mana",
+      "value": 0.1,
+      "desc": "마나 생산 +10%"
+    },
+    {
+      "key": "BNN",
+      "name": "별빛·폭풍·폭풍의 서약",
+      "effect": "crit",
+      "value": 0.07,
+      "desc": "치명타 +7%p"
+    },
+    {
+      "key": "BNP",
+      "name": "별빛·폭풍·황금의 서약",
+      "effect": "spell",
+      "value": 0.12,
+      "desc": "스킬 피해 +12%"
+    },
+    {
+      "key": "BNQ",
+      "name": "별빛·폭풍·왕실의 서약",
+      "effect": "gold",
+      "value": 0.1,
+      "desc": "골드 생산 +10%"
+    },
+    {
+      "key": "BNR",
+      "name": "폭풍의 기사단",
+      "effect": "rate",
+      "value": 0.15,
+      "desc": "공격 속도 +15%"
+    },
+    {
+      "key": "BPP",
+      "name": "별빛·황금·황금의 서약",
+      "effect": "gold",
+      "value": 0.1,
+      "desc": "골드 생산 +10%"
+    },
+    {
+      "key": "BPQ",
+      "name": "별빛 연금술",
+      "effect": "mana",
+      "value": 0.15,
+      "desc": "마나 생산 +15%"
+    },
+    {
+      "key": "BPR",
+      "name": "별빛·황금·강철의 서약",
+      "effect": "spell",
+      "value": 0.12,
+      "desc": "스킬 피해 +12%"
+    },
+    {
+      "key": "BQQ",
+      "name": "별빛·왕실·왕실의 서약",
+      "effect": "spell",
+      "value": 0.12,
+      "desc": "스킬 피해 +12%"
+    },
+    {
+      "key": "BQR",
+      "name": "천상의 포격",
+      "effect": "spell",
+      "value": 0.15,
+      "desc": "스킬 피해 +15%"
+    },
+    {
+      "key": "BRR",
+      "name": "별빛·강철·강철의 서약",
+      "effect": "pierce",
+      "value": 6,
+      "desc": "방어 관통 +60"
+    },
+    {
+      "key": "KKN",
+      "name": "신성·신성·폭풍의 서약",
+      "effect": "guard",
+      "value": 0.07,
+      "desc": "성벽 피해 -7%"
+    },
+    {
+      "key": "KKP",
+      "name": "신성·신성·황금의 서약",
+      "effect": "guard",
+      "value": 0.07,
+      "desc": "성벽 피해 -7%"
+    },
+    {
+      "key": "KKQ",
+      "name": "신성·신성·왕실의 서약",
+      "effect": "guard",
+      "value": 0.07,
+      "desc": "성벽 피해 -7%"
+    },
+    {
+      "key": "KKR",
+      "name": "신성·신성·강철의 서약",
+      "effect": "guard",
+      "value": 0.07,
+      "desc": "성벽 피해 -7%"
+    },
+    {
+      "key": "KNN",
+      "name": "신성·폭풍·폭풍의 서약",
+      "effect": "crit",
+      "value": 0.07,
+      "desc": "치명타 +7%p"
+    },
+    {
+      "key": "KNP",
+      "name": "왕실 선봉대",
+      "effect": "guard",
+      "value": 0.1,
+      "desc": "성벽 받는 피해 -10%"
+    },
+    {
+      "key": "KNQ",
+      "name": "신성·폭풍·왕실의 서약",
+      "effect": "mana",
+      "value": 0.1,
+      "desc": "마나 생산 +10%"
+    },
+    {
+      "key": "KNR",
+      "name": "신성·폭풍·강철의 서약",
+      "effect": "crit",
+      "value": 0.07,
+      "desc": "치명타 +7%p"
+    },
+    {
+      "key": "KPP",
+      "name": "신성·황금·황금의 서약",
+      "effect": "gold",
+      "value": 0.1,
+      "desc": "골드 생산 +10%"
+    },
+    {
+      "key": "KPQ",
+      "name": "신성·황금·왕실의 서약",
+      "effect": "discount",
+      "value": 1,
+      "desc": "스킬 마나 비용 -1"
+    },
+    {
+      "key": "KPR",
+      "name": "신성·황금·강철의 서약",
+      "effect": "guard",
+      "value": 0.07,
+      "desc": "성벽 피해 -7%"
+    },
+    {
+      "key": "KQQ",
+      "name": "신성·왕실·왕실의 서약",
+      "effect": "spell",
+      "value": 0.12,
+      "desc": "스킬 피해 +12%"
+    },
+    {
+      "key": "KQR",
+      "name": "신성·왕실·강철의 서약",
+      "effect": "gold",
+      "value": 0.1,
+      "desc": "골드 생산 +10%"
+    },
+    {
+      "key": "KRR",
+      "name": "신성·강철·강철의 서약",
+      "effect": "pierce",
+      "value": 6,
+      "desc": "방어 관통 +60"
+    },
+    {
+      "key": "NNP",
+      "name": "폭풍·폭풍·황금의 서약",
+      "effect": "crit",
+      "value": 0.07,
+      "desc": "치명타 +7%p"
+    },
+    {
+      "key": "NNQ",
+      "name": "폭풍·폭풍·왕실의 서약",
+      "effect": "crit",
+      "value": 0.07,
+      "desc": "치명타 +7%p"
+    },
+    {
+      "key": "NNR",
+      "name": "폭풍·폭풍·강철의 서약",
+      "effect": "crit",
+      "value": 0.07,
+      "desc": "치명타 +7%p"
+    },
+    {
+      "key": "NPP",
+      "name": "폭풍·황금·황금의 서약",
+      "effect": "gold",
+      "value": 0.1,
+      "desc": "골드 생산 +10%"
+    },
+    {
+      "key": "NPQ",
+      "name": "폭풍·황금·왕실의 서약",
+      "effect": "crit",
+      "value": 0.07,
+      "desc": "치명타 +7%p"
+    },
+    {
+      "key": "NPR",
+      "name": "폭풍·황금·강철의 서약",
+      "effect": "rate",
+      "value": 0.08,
+      "desc": "공격 속도 +8%"
+    },
+    {
+      "key": "NQQ",
+      "name": "폭풍·왕실·왕실의 서약",
+      "effect": "spell",
+      "value": 0.12,
+      "desc": "스킬 피해 +12%"
+    },
+    {
+      "key": "NQR",
+      "name": "폭풍·왕실·강철의 서약",
+      "effect": "mana",
+      "value": 0.1,
+      "desc": "마나 생산 +10%"
+    },
+    {
+      "key": "NRR",
+      "name": "폭풍·강철·강철의 서약",
+      "effect": "pierce",
+      "value": 6,
+      "desc": "방어 관통 +60"
+    },
+    {
+      "key": "PPQ",
+      "name": "황금·황금·왕실의 서약",
+      "effect": "gold",
+      "value": 0.1,
+      "desc": "골드 생산 +10%"
+    },
+    {
+      "key": "PPR",
+      "name": "황금·황금·강철의 서약",
+      "effect": "gold",
+      "value": 0.1,
+      "desc": "골드 생산 +10%"
+    },
+    {
+      "key": "PQQ",
+      "name": "황금·왕실·왕실의 서약",
+      "effect": "spell",
+      "value": 0.12,
+      "desc": "스킬 피해 +12%"
+    },
+    {
+      "key": "PQR",
+      "name": "황금·왕실·강철의 서약",
+      "effect": "pierce",
+      "value": 6,
+      "desc": "방어 관통 +60"
+    },
+    {
+      "key": "PRR",
+      "name": "황금·강철·강철의 서약",
+      "effect": "pierce",
+      "value": 6,
+      "desc": "방어 관통 +60"
+    },
+    {
+      "key": "QQR",
+      "name": "왕실·왕실·강철의 서약",
+      "effect": "spell",
+      "value": 0.12,
+      "desc": "스킬 피해 +12%"
+    },
+    {
+      "key": "QRR",
+      "name": "왕실·강철·강철의 서약",
+      "effect": "pierce",
+      "value": 6,
+      "desc": "방어 관통 +60"
+    }
+  ],
+  "thresholds": [
+    3,
+    5,
+    8,
+    12,
+    16
+  ],
+  "tier_bonus": [
+    0,
+    0.1,
+    0.2,
+    0.35,
+    0.5
+  ],
+  "challenges": [
+    {
+      "id": "wave_01",
+      "name": "왕국의 수호자 01",
+      "metric": "wave",
+      "goal": 1,
+      "desc": "웨이브 클리어 1",
+      "reward": "칭호: 왕국의 수호자 01 / 여명의 방랑기사 해금",
+      "starter": "c01"
+    },
+    {
+      "id": "wave_02",
+      "name": "왕국의 수호자 02",
+      "metric": "wave",
+      "goal": 3,
+      "desc": "웨이브 클리어 3",
+      "reward": "칭호: 왕국의 수호자 02",
+      "starter": ""
+    },
+    {
+      "id": "wave_03",
+      "name": "왕국의 수호자 03",
+      "metric": "wave",
+      "goal": 5,
+      "desc": "웨이브 클리어 5",
+      "reward": "칭호: 왕국의 수호자 03 / 황혼의 방랑기사 해금",
+      "starter": "c02"
+    },
+    {
+      "id": "wave_04",
+      "name": "왕국의 수호자 04",
+      "metric": "wave",
+      "goal": 10,
+      "desc": "웨이브 클리어 10",
+      "reward": "칭호: 왕국의 수호자 04",
+      "starter": ""
+    },
+    {
+      "id": "wave_05",
+      "name": "왕국의 수호자 05",
+      "metric": "wave",
+      "goal": 15,
+      "desc": "웨이브 클리어 15",
+      "reward": "칭호: 왕국의 수호자 05 / 천상의 방랑기사 해금",
+      "starter": "c03"
+    },
+    {
+      "id": "wave_06",
+      "name": "왕국의 수호자 06",
+      "metric": "wave",
+      "goal": 20,
+      "desc": "웨이브 클리어 20",
+      "reward": "칭호: 왕국의 수호자 06",
+      "starter": ""
+    },
+    {
+      "id": "wave_07",
+      "name": "왕국의 수호자 07",
+      "metric": "wave",
+      "goal": 30,
+      "desc": "웨이브 클리어 30",
+      "reward": "칭호: 왕국의 수호자 07",
+      "starter": ""
+    },
+    {
+      "id": "wave_08",
+      "name": "왕국의 수호자 08",
+      "metric": "wave",
+      "goal": 50,
+      "desc": "웨이브 클리어 50",
+      "reward": "칭호: 왕국의 수호자 08",
+      "starter": ""
+    },
+    {
+      "id": "wave_09",
+      "name": "왕국의 수호자 09",
+      "metric": "wave",
+      "goal": 75,
+      "desc": "웨이브 클리어 75",
+      "reward": "칭호: 왕국의 수호자 09",
+      "starter": ""
+    },
+    {
+      "id": "wave_10",
+      "name": "왕국의 수호자 10",
+      "metric": "wave",
+      "goal": 100,
+      "desc": "웨이브 클리어 100",
+      "reward": "칭호: 왕국의 수호자 10",
+      "starter": ""
+    },
+    {
+      "id": "kills_01",
+      "name": "혼돈의 사냥꾼 01",
+      "metric": "kills",
+      "goal": 10,
+      "desc": "누적 처치 10",
+      "reward": "칭호: 혼돈의 사냥꾼 01 / 여명의 수호기사 해금",
+      "starter": "c04"
+    },
+    {
+      "id": "kills_02",
+      "name": "혼돈의 사냥꾼 02",
+      "metric": "kills",
+      "goal": 25,
+      "desc": "누적 처치 25",
+      "reward": "칭호: 혼돈의 사냥꾼 02",
+      "starter": ""
+    },
+    {
+      "id": "kills_03",
+      "name": "혼돈의 사냥꾼 03",
+      "metric": "kills",
+      "goal": 50,
+      "desc": "누적 처치 50",
+      "reward": "칭호: 혼돈의 사냥꾼 03 / 황혼의 수호기사 해금",
+      "starter": "c05"
+    },
+    {
+      "id": "kills_04",
+      "name": "혼돈의 사냥꾼 04",
+      "metric": "kills",
+      "goal": 100,
+      "desc": "누적 처치 100",
+      "reward": "칭호: 혼돈의 사냥꾼 04",
+      "starter": ""
+    },
+    {
+      "id": "kills_05",
+      "name": "혼돈의 사냥꾼 05",
+      "metric": "kills",
+      "goal": 250,
+      "desc": "누적 처치 250",
+      "reward": "칭호: 혼돈의 사냥꾼 05 / 천상의 수호기사 해금",
+      "starter": "c06"
+    },
+    {
+      "id": "kills_06",
+      "name": "혼돈의 사냥꾼 06",
+      "metric": "kills",
+      "goal": 500,
+      "desc": "누적 처치 500",
+      "reward": "칭호: 혼돈의 사냥꾼 06",
+      "starter": ""
+    },
+    {
+      "id": "kills_07",
+      "name": "혼돈의 사냥꾼 07",
+      "metric": "kills",
+      "goal": 1000,
+      "desc": "누적 처치 1,000",
+      "reward": "칭호: 혼돈의 사냥꾼 07",
+      "starter": ""
+    },
+    {
+      "id": "kills_08",
+      "name": "혼돈의 사냥꾼 08",
+      "metric": "kills",
+      "goal": 2500,
+      "desc": "누적 처치 2,500",
+      "reward": "칭호: 혼돈의 사냥꾼 08",
+      "starter": ""
+    },
+    {
+      "id": "kills_09",
+      "name": "혼돈의 사냥꾼 09",
+      "metric": "kills",
+      "goal": 5000,
+      "desc": "누적 처치 5,000",
+      "reward": "칭호: 혼돈의 사냥꾼 09",
+      "starter": ""
+    },
+    {
+      "id": "kills_10",
+      "name": "혼돈의 사냥꾼 10",
+      "metric": "kills",
+      "goal": 10000,
+      "desc": "누적 처치 10,000",
+      "reward": "칭호: 혼돈의 사냥꾼 10",
+      "starter": ""
+    },
+    {
+      "id": "casts_01",
+      "name": "마력의 지휘관 01",
+      "metric": "casts",
+      "goal": 5,
+      "desc": "누적 스킬 5",
+      "reward": "칭호: 마력의 지휘관 01 / 여명의 대장군 해금",
+      "starter": "c07"
+    },
+    {
+      "id": "casts_02",
+      "name": "마력의 지휘관 02",
+      "metric": "casts",
+      "goal": 15,
+      "desc": "누적 스킬 15",
+      "reward": "칭호: 마력의 지휘관 02",
+      "starter": ""
+    },
+    {
+      "id": "casts_03",
+      "name": "마력의 지휘관 03",
+      "metric": "casts",
+      "goal": 30,
+      "desc": "누적 스킬 30",
+      "reward": "칭호: 마력의 지휘관 03 / 황혼의 대장군 해금",
+      "starter": "c08"
+    },
+    {
+      "id": "casts_04",
+      "name": "마력의 지휘관 04",
+      "metric": "casts",
+      "goal": 60,
+      "desc": "누적 스킬 60",
+      "reward": "칭호: 마력의 지휘관 04",
+      "starter": ""
+    },
+    {
+      "id": "casts_05",
+      "name": "마력의 지휘관 05",
+      "metric": "casts",
+      "goal": 100,
+      "desc": "누적 스킬 100",
+      "reward": "칭호: 마력의 지휘관 05 / 천상의 대장군 해금",
+      "starter": "c09"
+    },
+    {
+      "id": "casts_06",
+      "name": "마력의 지휘관 06",
+      "metric": "casts",
+      "goal": 200,
+      "desc": "누적 스킬 200",
+      "reward": "칭호: 마력의 지휘관 06",
+      "starter": ""
+    },
+    {
+      "id": "casts_07",
+      "name": "마력의 지휘관 07",
+      "metric": "casts",
+      "goal": 400,
+      "desc": "누적 스킬 400",
+      "reward": "칭호: 마력의 지휘관 07",
+      "starter": ""
+    },
+    {
+      "id": "casts_08",
+      "name": "마력의 지휘관 08",
+      "metric": "casts",
+      "goal": 800,
+      "desc": "누적 스킬 800",
+      "reward": "칭호: 마력의 지휘관 08",
+      "starter": ""
+    },
+    {
+      "id": "casts_09",
+      "name": "마력의 지휘관 09",
+      "metric": "casts",
+      "goal": 1500,
+      "desc": "누적 스킬 1,500",
+      "reward": "칭호: 마력의 지휘관 09",
+      "starter": ""
+    },
+    {
+      "id": "casts_10",
+      "name": "마력의 지휘관 10",
+      "metric": "casts",
+      "goal": 3000,
+      "desc": "누적 스킬 3,000",
+      "reward": "칭호: 마력의 지휘관 10",
+      "starter": ""
+    },
+    {
+      "id": "gold_01",
+      "name": "황금의 장인 01",
+      "metric": "gold",
+      "goal": 50,
+      "desc": "체인 골드 누적 생산 50",
+      "reward": "칭호: 황금의 장인 01 / 여명의 상인 해금",
+      "starter": "c10"
+    },
+    {
+      "id": "gold_02",
+      "name": "황금의 장인 02",
+      "metric": "gold",
+      "goal": 100,
+      "desc": "체인 골드 누적 생산 100",
+      "reward": "칭호: 황금의 장인 02",
+      "starter": ""
+    },
+    {
+      "id": "gold_03",
+      "name": "황금의 장인 03",
+      "metric": "gold",
+      "goal": 250,
+      "desc": "체인 골드 누적 생산 250",
+      "reward": "칭호: 황금의 장인 03 / 황혼의 상인 해금",
+      "starter": "c11"
+    },
+    {
+      "id": "gold_04",
+      "name": "황금의 장인 04",
+      "metric": "gold",
+      "goal": 500,
+      "desc": "체인 골드 누적 생산 500",
+      "reward": "칭호: 황금의 장인 04",
+      "starter": ""
+    },
+    {
+      "id": "gold_05",
+      "name": "황금의 장인 05",
+      "metric": "gold",
+      "goal": 1000,
+      "desc": "체인 골드 누적 생산 1,000",
+      "reward": "칭호: 황금의 장인 05 / 천상의 상인 해금",
+      "starter": "c12"
+    },
+    {
+      "id": "gold_06",
+      "name": "황금의 장인 06",
+      "metric": "gold",
+      "goal": 2500,
+      "desc": "체인 골드 누적 생산 2,500",
+      "reward": "칭호: 황금의 장인 06",
+      "starter": ""
+    },
+    {
+      "id": "gold_07",
+      "name": "황금의 장인 07",
+      "metric": "gold",
+      "goal": 5000,
+      "desc": "체인 골드 누적 생산 5,000",
+      "reward": "칭호: 황금의 장인 07",
+      "starter": ""
+    },
+    {
+      "id": "gold_08",
+      "name": "황금의 장인 08",
+      "metric": "gold",
+      "goal": 10000,
+      "desc": "체인 골드 누적 생산 10,000",
+      "reward": "칭호: 황금의 장인 08",
+      "starter": ""
+    },
+    {
+      "id": "gold_09",
+      "name": "황금의 장인 09",
+      "metric": "gold",
+      "goal": 25000,
+      "desc": "체인 골드 누적 생산 25,000",
+      "reward": "칭호: 황금의 장인 09",
+      "starter": ""
+    },
+    {
+      "id": "gold_10",
+      "name": "황금의 장인 10",
+      "metric": "gold",
+      "goal": 50000,
+      "desc": "체인 골드 누적 생산 50,000",
+      "reward": "칭호: 황금의 장인 10",
+      "starter": ""
+    },
+    {
+      "id": "mana_01",
+      "name": "별빛의 연금술사 01",
+      "metric": "mana",
+      "goal": 8,
+      "desc": "체인 마나 누적 생산 8",
+      "reward": "칭호: 별빛의 연금술사 01 / 여명의 연금술사 해금",
+      "starter": "c13"
+    },
+    {
+      "id": "mana_02",
+      "name": "별빛의 연금술사 02",
+      "metric": "mana",
+      "goal": 20,
+      "desc": "체인 마나 누적 생산 20",
+      "reward": "칭호: 별빛의 연금술사 02",
+      "starter": ""
+    },
+    {
+      "id": "mana_03",
+      "name": "별빛의 연금술사 03",
+      "metric": "mana",
+      "goal": 40,
+      "desc": "체인 마나 누적 생산 40",
+      "reward": "칭호: 별빛의 연금술사 03 / 황혼의 연금술사 해금",
+      "starter": "c14"
+    },
+    {
+      "id": "mana_04",
+      "name": "별빛의 연금술사 04",
+      "metric": "mana",
+      "goal": 80,
+      "desc": "체인 마나 누적 생산 80",
+      "reward": "칭호: 별빛의 연금술사 04",
+      "starter": ""
+    },
+    {
+      "id": "mana_05",
+      "name": "별빛의 연금술사 05",
+      "metric": "mana",
+      "goal": 160,
+      "desc": "체인 마나 누적 생산 160",
+      "reward": "칭호: 별빛의 연금술사 05 / 천상의 연금술사 해금",
+      "starter": "c15"
+    },
+    {
+      "id": "mana_06",
+      "name": "별빛의 연금술사 06",
+      "metric": "mana",
+      "goal": 320,
+      "desc": "체인 마나 누적 생산 320",
+      "reward": "칭호: 별빛의 연금술사 06",
+      "starter": ""
+    },
+    {
+      "id": "mana_07",
+      "name": "별빛의 연금술사 07",
+      "metric": "mana",
+      "goal": 600,
+      "desc": "체인 마나 누적 생산 1,500",
+      "reward": "칭호: 별빛의 연금술사 07",
+      "starter": ""
+    },
+    {
+      "id": "mana_08",
+      "name": "별빛의 연금술사 08",
+      "metric": "mana",
+      "goal": 1200,
+      "desc": "체인 마나 누적 생산 3,000",
+      "reward": "칭호: 별빛의 연금술사 08",
+      "starter": ""
+    },
+    {
+      "id": "mana_09",
+      "name": "별빛의 연금술사 09",
+      "metric": "mana",
+      "goal": 2400,
+      "desc": "체인 마나 누적 생산 6,000",
+      "reward": "칭호: 별빛의 연금술사 09",
+      "starter": ""
+    },
+    {
+      "id": "mana_10",
+      "name": "별빛의 연금술사 10",
+      "metric": "mana",
+      "goal": 4800,
+      "desc": "체인 마나 누적 생산 12,000",
+      "reward": "칭호: 별빛의 연금술사 10",
+      "starter": ""
+    },
+    {
+      "id": "pop_01",
+      "name": "대군의 지휘관 01",
+      "metric": "pop",
+      "goal": 10,
+      "desc": "최대 인구수 확보 10",
+      "reward": "칭호: 대군의 지휘관 01 / 여명의 사령관 해금",
+      "starter": "c16"
+    },
+    {
+      "id": "pop_02",
+      "name": "대군의 지휘관 02",
+      "metric": "pop",
+      "goal": 12,
+      "desc": "최대 인구수 확보 12",
+      "reward": "칭호: 대군의 지휘관 02",
+      "starter": ""
+    },
+    {
+      "id": "pop_03",
+      "name": "대군의 지휘관 03",
+      "metric": "pop",
+      "goal": 16,
+      "desc": "최대 인구수 확보 16",
+      "reward": "칭호: 대군의 지휘관 03 / 황혼의 사령관 해금",
+      "starter": "c17"
+    },
+    {
+      "id": "pop_04",
+      "name": "대군의 지휘관 04",
+      "metric": "pop",
+      "goal": 20,
+      "desc": "최대 인구수 확보 20",
+      "reward": "칭호: 대군의 지휘관 04",
+      "starter": ""
+    },
+    {
+      "id": "pop_05",
+      "name": "대군의 지휘관 05",
+      "metric": "pop",
+      "goal": 26,
+      "desc": "최대 인구수 확보 26",
+      "reward": "칭호: 대군의 지휘관 05 / 천상의 사령관 해금",
+      "starter": "c18"
+    },
+    {
+      "id": "pop_06",
+      "name": "대군의 지휘관 06",
+      "metric": "pop",
+      "goal": 34,
+      "desc": "최대 인구수 확보 34",
+      "reward": "칭호: 대군의 지휘관 06",
+      "starter": ""
+    },
+    {
+      "id": "pop_07",
+      "name": "대군의 지휘관 07",
+      "metric": "pop",
+      "goal": 44,
+      "desc": "최대 인구수 확보 44",
+      "reward": "칭호: 대군의 지휘관 07",
+      "starter": ""
+    },
+    {
+      "id": "pop_08",
+      "name": "대군의 지휘관 08",
+      "metric": "pop",
+      "goal": 60,
+      "desc": "최대 인구수 확보 60",
+      "reward": "칭호: 대군의 지휘관 08",
+      "starter": ""
+    },
+    {
+      "id": "pop_09",
+      "name": "대군의 지휘관 09",
+      "metric": "pop",
+      "goal": 80,
+      "desc": "최대 인구수 확보 80",
+      "reward": "칭호: 대군의 지휘관 09",
+      "starter": ""
+    },
+    {
+      "id": "pop_10",
+      "name": "대군의 지휘관 10",
+      "metric": "pop",
+      "goal": 100,
+      "desc": "최대 인구수 확보 100",
+      "reward": "칭호: 대군의 지휘관 10",
+      "starter": ""
+    },
+    {
+      "id": "chain_01",
+      "name": "연결의 건축가 01",
+      "metric": "chain",
+      "goal": 3,
+      "desc": "최대 생산 연결 규모 3",
+      "reward": "칭호: 연결의 건축가 01 / 여명의 건축가 해금",
+      "starter": "c19"
+    },
+    {
+      "id": "chain_02",
+      "name": "연결의 건축가 02",
+      "metric": "chain",
+      "goal": 4,
+      "desc": "최대 생산 연결 규모 4",
+      "reward": "칭호: 연결의 건축가 02",
+      "starter": ""
+    },
+    {
+      "id": "chain_03",
+      "name": "연결의 건축가 03",
+      "metric": "chain",
+      "goal": 5,
+      "desc": "최대 생산 연결 규모 5",
+      "reward": "칭호: 연결의 건축가 03 / 황혼의 건축가 해금",
+      "starter": "c20"
+    },
+    {
+      "id": "chain_04",
+      "name": "연결의 건축가 04",
+      "metric": "chain",
+      "goal": 6,
+      "desc": "최대 생산 연결 규모 6",
+      "reward": "칭호: 연결의 건축가 04",
+      "starter": ""
+    },
+    {
+      "id": "chain_05",
+      "name": "연결의 건축가 05",
+      "metric": "chain",
+      "goal": 8,
+      "desc": "최대 생산 연결 규모 8",
+      "reward": "칭호: 연결의 건축가 05 / 천상의 건축가 해금",
+      "starter": "c21"
+    },
+    {
+      "id": "chain_06",
+      "name": "연결의 건축가 06",
+      "metric": "chain",
+      "goal": 10,
+      "desc": "최대 생산 연결 규모 10",
+      "reward": "칭호: 연결의 건축가 06",
+      "starter": ""
+    },
+    {
+      "id": "chain_07",
+      "name": "연결의 건축가 07",
+      "metric": "chain",
+      "goal": 12,
+      "desc": "최대 생산 연결 규모 12",
+      "reward": "칭호: 연결의 건축가 07",
+      "starter": ""
+    },
+    {
+      "id": "chain_08",
+      "name": "연결의 건축가 08",
+      "metric": "chain",
+      "goal": 16,
+      "desc": "최대 생산 연결 규모 16",
+      "reward": "칭호: 연결의 건축가 08",
+      "starter": ""
+    },
+    {
+      "id": "chain_09",
+      "name": "연결의 건축가 09",
+      "metric": "chain",
+      "goal": 24,
+      "desc": "최대 생산 연결 규모 24",
+      "reward": "칭호: 연결의 건축가 09",
+      "starter": ""
+    },
+    {
+      "id": "chain_10",
+      "name": "연결의 건축가 10",
+      "metric": "chain",
+      "goal": 32,
+      "desc": "최대 생산 연결 규모 32",
+      "reward": "칭호: 연결의 건축가 10",
+      "starter": ""
+    },
+    {
+      "id": "recipes_01",
+      "name": "운명의 연구자 01",
+      "metric": "recipes",
+      "goal": 1,
+      "desc": "한 원정에서 발견한 시너지 종류 1",
+      "reward": "칭호: 운명의 연구자 01 / 여명의 현자 해금",
+      "starter": "c22"
+    },
+    {
+      "id": "recipes_02",
+      "name": "운명의 연구자 02",
+      "metric": "recipes",
+      "goal": 2,
+      "desc": "한 원정에서 발견한 시너지 종류 2",
+      "reward": "칭호: 운명의 연구자 02",
+      "starter": ""
+    },
+    {
+      "id": "recipes_03",
+      "name": "운명의 연구자 03",
+      "metric": "recipes",
+      "goal": 3,
+      "desc": "한 원정에서 발견한 시너지 종류 3",
+      "reward": "칭호: 운명의 연구자 03 / 황혼의 현자 해금",
+      "starter": "c23"
+    },
+    {
+      "id": "recipes_04",
+      "name": "운명의 연구자 04",
+      "metric": "recipes",
+      "goal": 4,
+      "desc": "한 원정에서 발견한 시너지 종류 4",
+      "reward": "칭호: 운명의 연구자 04",
+      "starter": ""
+    },
+    {
+      "id": "recipes_05",
+      "name": "운명의 연구자 05",
+      "metric": "recipes",
+      "goal": 5,
+      "desc": "한 원정에서 발견한 시너지 종류 5",
+      "reward": "칭호: 운명의 연구자 05 / 천상의 현자 해금",
+      "starter": "c24"
+    },
+    {
+      "id": "recipes_06",
+      "name": "운명의 연구자 06",
+      "metric": "recipes",
+      "goal": 7,
+      "desc": "한 원정에서 발견한 시너지 종류 7",
+      "reward": "칭호: 운명의 연구자 06",
+      "starter": ""
+    },
+    {
+      "id": "recipes_07",
+      "name": "운명의 연구자 07",
+      "metric": "recipes",
+      "goal": 10,
+      "desc": "한 원정에서 발견한 시너지 종류 10",
+      "reward": "칭호: 운명의 연구자 07",
+      "starter": ""
+    },
+    {
+      "id": "recipes_08",
+      "name": "운명의 연구자 08",
+      "metric": "recipes",
+      "goal": 14,
+      "desc": "한 원정에서 발견한 시너지 종류 14",
+      "reward": "칭호: 운명의 연구자 08",
+      "starter": ""
+    },
+    {
+      "id": "recipes_09",
+      "name": "운명의 연구자 09",
+      "metric": "recipes",
+      "goal": 20,
+      "desc": "한 원정에서 발견한 시너지 종류 20",
+      "reward": "칭호: 운명의 연구자 09",
+      "starter": ""
+    },
+    {
+      "id": "recipes_10",
+      "name": "운명의 연구자 10",
+      "metric": "recipes",
+      "goal": 30,
+      "desc": "한 원정에서 발견한 시너지 종류 30",
+      "reward": "칭호: 운명의 연구자 10",
+      "starter": ""
+    },
+    {
+      "id": "nomana_01",
+      "name": "침묵의 기사 01",
+      "metric": "nomana",
+      "goal": 1,
+      "desc": "연속 마나 미사용 클리어 1",
+      "reward": "칭호: 침묵의 기사 01 / 여명의 검성 해금",
+      "starter": "c25"
+    },
+    {
+      "id": "nomana_02",
+      "name": "침묵의 기사 02",
+      "metric": "nomana",
+      "goal": 2,
+      "desc": "연속 마나 미사용 클리어 2",
+      "reward": "칭호: 침묵의 기사 02",
+      "starter": ""
+    },
+    {
+      "id": "nomana_03",
+      "name": "침묵의 기사 03",
+      "metric": "nomana",
+      "goal": 3,
+      "desc": "연속 마나 미사용 클리어 3",
+      "reward": "칭호: 침묵의 기사 03 / 황혼의 검성 해금",
+      "starter": "c26"
+    },
+    {
+      "id": "nomana_04",
+      "name": "침묵의 기사 04",
+      "metric": "nomana",
+      "goal": 5,
+      "desc": "연속 마나 미사용 클리어 5",
+      "reward": "칭호: 침묵의 기사 04",
+      "starter": ""
+    },
+    {
+      "id": "nomana_05",
+      "name": "침묵의 기사 05",
+      "metric": "nomana",
+      "goal": 7,
+      "desc": "연속 마나 미사용 클리어 7",
+      "reward": "칭호: 침묵의 기사 05 / 천상의 검성 해금",
+      "starter": "c27"
+    },
+    {
+      "id": "nomana_06",
+      "name": "침묵의 기사 06",
+      "metric": "nomana",
+      "goal": 10,
+      "desc": "연속 마나 미사용 클리어 10",
+      "reward": "칭호: 침묵의 기사 06",
+      "starter": ""
+    },
+    {
+      "id": "nomana_07",
+      "name": "침묵의 기사 07",
+      "metric": "nomana",
+      "goal": 15,
+      "desc": "연속 마나 미사용 클리어 15",
+      "reward": "칭호: 침묵의 기사 07",
+      "starter": ""
+    },
+    {
+      "id": "nomana_08",
+      "name": "침묵의 기사 08",
+      "metric": "nomana",
+      "goal": 20,
+      "desc": "연속 마나 미사용 클리어 20",
+      "reward": "칭호: 침묵의 기사 08",
+      "starter": ""
+    },
+    {
+      "id": "nomana_09",
+      "name": "침묵의 기사 09",
+      "metric": "nomana",
+      "goal": 30,
+      "desc": "연속 마나 미사용 클리어 30",
+      "reward": "칭호: 침묵의 기사 09",
+      "starter": ""
+    },
+    {
+      "id": "nomana_10",
+      "name": "침묵의 기사 10",
+      "metric": "nomana",
+      "goal": 50,
+      "desc": "연속 마나 미사용 클리어 50",
+      "reward": "칭호: 침묵의 기사 10",
+      "starter": ""
+    },
+    {
+      "id": "nowall_01",
+      "name": "완벽한 방벽 01",
+      "metric": "nowall",
+      "goal": 1,
+      "desc": "연속 성벽·왕궁 무피해 클리어 1",
+      "reward": "칭호: 완벽한 방벽 01 / 여명의 성기사 해금",
+      "starter": "c28"
+    },
+    {
+      "id": "nowall_02",
+      "name": "완벽한 방벽 02",
+      "metric": "nowall",
+      "goal": 2,
+      "desc": "연속 성벽·왕궁 무피해 클리어 2",
+      "reward": "칭호: 완벽한 방벽 02",
+      "starter": ""
+    },
+    {
+      "id": "nowall_03",
+      "name": "완벽한 방벽 03",
+      "metric": "nowall",
+      "goal": 3,
+      "desc": "연속 성벽·왕궁 무피해 클리어 3",
+      "reward": "칭호: 완벽한 방벽 03 / 황혼의 성기사 해금",
+      "starter": "c29"
+    },
+    {
+      "id": "nowall_04",
+      "name": "완벽한 방벽 04",
+      "metric": "nowall",
+      "goal": 5,
+      "desc": "연속 성벽·왕궁 무피해 클리어 5",
+      "reward": "칭호: 완벽한 방벽 04",
+      "starter": ""
+    },
+    {
+      "id": "nowall_05",
+      "name": "완벽한 방벽 05",
+      "metric": "nowall",
+      "goal": 7,
+      "desc": "연속 성벽·왕궁 무피해 클리어 7",
+      "reward": "칭호: 완벽한 방벽 05",
+      "starter": ""
+    },
+    {
+      "id": "nowall_06",
+      "name": "완벽한 방벽 06",
+      "metric": "nowall",
+      "goal": 10,
+      "desc": "연속 성벽·왕궁 무피해 클리어 10",
+      "reward": "칭호: 완벽한 방벽 06",
+      "starter": ""
+    },
+    {
+      "id": "nowall_07",
+      "name": "완벽한 방벽 07",
+      "metric": "nowall",
+      "goal": 15,
+      "desc": "연속 성벽·왕궁 무피해 클리어 15",
+      "reward": "칭호: 완벽한 방벽 07",
+      "starter": ""
+    },
+    {
+      "id": "nowall_08",
+      "name": "완벽한 방벽 08",
+      "metric": "nowall",
+      "goal": 20,
+      "desc": "연속 성벽·왕궁 무피해 클리어 20",
+      "reward": "칭호: 완벽한 방벽 08",
+      "starter": ""
+    },
+    {
+      "id": "nowall_09",
+      "name": "완벽한 방벽 09",
+      "metric": "nowall",
+      "goal": 30,
+      "desc": "연속 성벽·왕궁 무피해 클리어 30",
+      "reward": "칭호: 완벽한 방벽 09",
+      "starter": ""
+    },
+    {
+      "id": "nowall_10",
+      "name": "완벽한 방벽 10",
+      "metric": "nowall",
+      "goal": 50,
+      "desc": "연속 성벽·왕궁 무피해 클리어 50",
+      "reward": "칭호: 완벽한 방벽 10",
+      "starter": ""
+    }
+  ],
+  "starters": [
+    {
+      "id": "royal",
+      "name": "왕국의 계승자",
+      "t": "R",
+      "effect": "none",
+      "value": 0,
+      "desc": "기본 시작 · 폰 / 룩 / 나이트 / 비숍",
+      "unlock": ""
+    },
+    {
+      "id": "c01",
+      "name": "여명의 방랑기사",
+      "t": "P",
+      "effect": "gold",
+      "value": 0.1,
+      "desc": "골드 생산 +10%",
+      "unlock": "wave_01"
+    },
+    {
+      "id": "c02",
+      "name": "황혼의 방랑기사",
+      "t": "R",
+      "effect": "mana",
+      "value": 0.12,
+      "desc": "마나 생산 +12%",
+      "unlock": "wave_03"
+    },
+    {
+      "id": "c03",
+      "name": "천상의 방랑기사",
+      "t": "B",
+      "effect": "pierce",
+      "value": 8,
+      "desc": "방어 관통 +80",
+      "unlock": "wave_05"
+    },
+    {
+      "id": "c04",
+      "name": "여명의 수호기사",
+      "t": "R",
+      "effect": "crit",
+      "value": 0.08,
+      "desc": "치명타 +8%p",
+      "unlock": "kills_01"
+    },
+    {
+      "id": "c05",
+      "name": "황혼의 수호기사",
+      "t": "B",
+      "effect": "spell",
+      "value": 0.15,
+      "desc": "스킬 피해 +15%",
+      "unlock": "kills_03"
+    },
+    {
+      "id": "c06",
+      "name": "천상의 수호기사",
+      "t": "N",
+      "effect": "guard",
+      "value": 0.1,
+      "desc": "성벽 피해 -10%",
+      "unlock": "kills_05"
+    },
+    {
+      "id": "c07",
+      "name": "여명의 대장군",
+      "t": "B",
+      "effect": "rate",
+      "value": 0.1,
+      "desc": "공격 속도 +10%",
+      "unlock": "casts_01"
+    },
+    {
+      "id": "c08",
+      "name": "황혼의 대장군",
+      "t": "N",
+      "effect": "gold",
+      "value": 0.1,
+      "desc": "골드 생산 +10%",
+      "unlock": "casts_03"
+    },
+    {
+      "id": "c09",
+      "name": "천상의 대장군",
+      "t": "Q",
+      "effect": "mana",
+      "value": 0.12,
+      "desc": "마나 생산 +12%",
+      "unlock": "casts_05"
+    },
+    {
+      "id": "c10",
+      "name": "여명의 상인",
+      "t": "N",
+      "effect": "pierce",
+      "value": 8,
+      "desc": "방어 관통 +80",
+      "unlock": "gold_01"
+    },
+    {
+      "id": "c11",
+      "name": "황혼의 상인",
+      "t": "Q",
+      "effect": "crit",
+      "value": 0.08,
+      "desc": "치명타 +8%p",
+      "unlock": "gold_03"
+    },
+    {
+      "id": "c12",
+      "name": "천상의 상인",
+      "t": "K",
+      "effect": "spell",
+      "value": 0.15,
+      "desc": "스킬 피해 +15%",
+      "unlock": "gold_05"
+    },
+    {
+      "id": "c13",
+      "name": "여명의 연금술사",
+      "t": "Q",
+      "effect": "guard",
+      "value": 0.1,
+      "desc": "성벽 피해 -10%",
+      "unlock": "mana_01"
+    },
+    {
+      "id": "c14",
+      "name": "황혼의 연금술사",
+      "t": "K",
+      "effect": "rate",
+      "value": 0.1,
+      "desc": "공격 속도 +10%",
+      "unlock": "mana_03"
+    },
+    {
+      "id": "c15",
+      "name": "천상의 연금술사",
+      "t": "R",
+      "effect": "gold",
+      "value": 0.1,
+      "desc": "골드 생산 +10%",
+      "unlock": "mana_05"
+    },
+    {
+      "id": "c16",
+      "name": "여명의 사령관",
+      "t": "K",
+      "effect": "mana",
+      "value": 0.12,
+      "desc": "마나 생산 +12%",
+      "unlock": "pop_01"
+    },
+    {
+      "id": "c17",
+      "name": "황혼의 사령관",
+      "t": "P",
+      "effect": "pierce",
+      "value": 8,
+      "desc": "방어 관통 +80",
+      "unlock": "pop_03"
+    },
+    {
+      "id": "c18",
+      "name": "천상의 사령관",
+      "t": "P",
+      "effect": "crit",
+      "value": 0.08,
+      "desc": "치명타 +8%p",
+      "unlock": "pop_05"
+    },
+    {
+      "id": "c19",
+      "name": "여명의 건축가",
+      "t": "P",
+      "effect": "spell",
+      "value": 0.15,
+      "desc": "스킬 피해 +15%",
+      "unlock": "chain_01"
+    },
+    {
+      "id": "c20",
+      "name": "황혼의 건축가",
+      "t": "R",
+      "effect": "guard",
+      "value": 0.1,
+      "desc": "성벽 피해 -10%",
+      "unlock": "chain_03"
+    },
+    {
+      "id": "c21",
+      "name": "천상의 건축가",
+      "t": "P",
+      "effect": "rate",
+      "value": 0.1,
+      "desc": "공격 속도 +10%",
+      "unlock": "chain_05"
+    },
+    {
+      "id": "c22",
+      "name": "여명의 현자",
+      "t": "B",
+      "effect": "gold",
+      "value": 0.1,
+      "desc": "골드 생산 +10%",
+      "unlock": "recipes_01"
+    },
+    {
+      "id": "c23",
+      "name": "황혼의 현자",
+      "t": "B",
+      "effect": "mana",
+      "value": 0.12,
+      "desc": "마나 생산 +12%",
+      "unlock": "recipes_03"
+    },
+    {
+      "id": "c24",
+      "name": "천상의 현자",
+      "t": "R",
+      "effect": "pierce",
+      "value": 8,
+      "desc": "방어 관통 +80",
+      "unlock": "recipes_05"
+    },
+    {
+      "id": "c25",
+      "name": "여명의 검성",
+      "t": "B",
+      "effect": "crit",
+      "value": 0.08,
+      "desc": "치명타 +8%p",
+      "unlock": "nomana_01"
+    },
+    {
+      "id": "c26",
+      "name": "황혼의 검성",
+      "t": "N",
+      "effect": "spell",
+      "value": 0.15,
+      "desc": "스킬 피해 +15%",
+      "unlock": "nomana_03"
+    },
+    {
+      "id": "c27",
+      "name": "천상의 검성",
+      "t": "P",
+      "effect": "guard",
+      "value": 0.1,
+      "desc": "성벽 피해 -10%",
+      "unlock": "nomana_05"
+    },
+    {
+      "id": "c28",
+      "name": "여명의 성기사",
+      "t": "N",
+      "effect": "rate",
+      "value": 0.1,
+      "desc": "공격 속도 +10%",
+      "unlock": "nowall_01"
+    },
+    {
+      "id": "c29",
+      "name": "황혼의 성기사",
+      "t": "Q",
+      "effect": "gold",
+      "value": 0.1,
+      "desc": "골드 생산 +10%",
+      "unlock": "nowall_03"
+    }
+  ],
+  "population": {
+    "base": 8,
+    "pawn": 4,
+    "costs": {
+      "P": 1,
+      "R": 2,
+      "B": 2,
+      "N": 2,
+      "Q": 3,
+      "K": 3
+    },
+    "myth": 4
+  },
+  "tiles": [
+    {
+      "id": "home",
+      "name": "주거지",
+      "desc": "인구 +1 (생산 폰)",
+      "color": "86c89b",
+      "pop": 1
+    },
+    {
+      "id": "gold",
+      "name": "황금 광산",
+      "desc": "생산 골드 +50%",
+      "color": "e8ba5c",
+      "gold": 0.5
+    },
+    {
+      "id": "mana",
+      "name": "마력 수정",
+      "desc": "생산 마나 +50%",
+      "color": "a899f0",
+      "mana": 0.5
+    },
+    {
+      "id": "barracks",
+      "name": "훈련소",
+      "desc": "전투 공격 +15%",
+      "color": "e79a79",
+      "atk": 0.15
+    },
+    {
+      "id": "fort",
+      "name": "방어 요새",
+      "desc": "전투 방어 +150",
+      "color": "8aaecf",
+      "armor": 15
+    },
+    {
+      "id": "royal_road",
+      "name": "왕립 도로",
+      "desc": "생산 기물 연결 유지 후 클리어: 다음 이동 +1",
+      "color": "80d6df",
+      "moves": 1
+    }
+  ],
+  "weapons": {
+    "BNR": {
+      "name": "폭풍룡의 성창",
+      "mode": "dragon",
+      "skill": "초월 · 쌍룡 천공"
+    },
+    "BKQ": {
+      "name": "천상의 왕홀",
+      "mode": "nova",
+      "skill": "초월 · 별들의 대심판"
+    },
+    "KPR": {
+      "name": "불멸의 성방패",
+      "mode": "ward",
+      "skill": "초월 · 황금 대성역"
+    },
+    "NNN": {
+      "name": "뇌신의 왕검",
+      "mode": "chain",
+      "skill": "초월 · 천둥의 대관식"
+    },
+    "QQQ": {
+      "name": "창세의 별지팡이",
+      "mode": "nova",
+      "skill": "초월 · 은하 재창조"
+    },
+    "PPP": {
+      "name": "황금 태양왕홀",
+      "mode": "gold",
+      "skill": "초월 · 황금 천벌"
+    },
+    "RRR": {
+      "name": "태양왕의 석궁",
+      "mode": "pierce",
+      "skill": "초월 · 태양 관통 심판"
+    },
+    "BBB": {
+      "name": "무한 유성서",
+      "mode": "nova",
+      "skill": "초월 · 별비 대폭발"
+    },
+    "KKK": {
+      "name": "영원왕의 왕관",
+      "mode": "ward",
+      "skill": "초월 · 영원한 대결계"
+    },
+    "PPR": {
+      "name": "황금 공성포",
+      "mode": "gold",
+      "skill": "초월 · 금빛 연쇄 포격"
+    },
+    "PQQ": {
+      "name": "황금별의 성배",
+      "mode": "gold",
+      "skill": "초월 · 별빛 대포화"
+    },
+    "BPP": {
+      "name": "생명의 나뭇가지",
+      "mode": "heal",
+      "skill": "초월 · 세계수의 숨결"
+    },
+    "NPP": {
+      "name": "질풍의 쌍검",
+      "mode": "chain",
+      "skill": "초월 · 뇌광의 대행진"
+    },
+    "KPP": {
+      "name": "풍요의 수호홀",
+      "mode": "heal",
+      "skill": "초월 · 풍요의 성역"
+    },
+    "PRR": {
+      "name": "금강의 방패",
+      "mode": "ward",
+      "skill": "초월 · 황금 대철옹성"
+    },
+    "BRR": {
+      "name": "화염 포신",
+      "mode": "pierce",
+      "skill": "초월 · 불꽃 대공성포"
+    },
+    "NRR": {
+      "name": "강철룡의 기창",
+      "mode": "dragon",
+      "skill": "초월 · 강철룡 대돌진"
+    },
+    "QRR": {
+      "name": "태양계의 왕궁검",
+      "mode": "pierce",
+      "skill": "초월 · 태양계 대붕괴"
+    },
+    "KRR": {
+      "name": "제국의 철벽",
+      "mode": "ward",
+      "skill": "초월 · 제국의 대방벽"
+    },
+    "BBN": {
+      "name": "서리의 마검",
+      "mode": "freeze",
+      "skill": "초월 · 영겁의 빙결"
+    },
+    "BBQ": {
+      "name": "달빛 수정구",
+      "mode": "freeze",
+      "skill": "초월 · 달빛 시간봉인"
+    },
+    "BBK": {
+      "name": "영겁의 모래시계",
+      "mode": "freeze",
+      "skill": "초월 · 영겁의 감옥"
+    },
+    "NNQ": {
+      "name": "폭풍의 왕홀",
+      "mode": "chain",
+      "skill": "초월 · 왕실 대뇌우"
+    },
+    "KNN": {
+      "name": "불사의 성검",
+      "mode": "heal",
+      "skill": "초월 · 기사단의 부활"
+    },
+    "KQQ": {
+      "name": "성운의 왕관",
+      "mode": "nova",
+      "skill": "초월 · 성운 대폭발"
+    },
+    "BKN": {
+      "name": "빙하룡의 창",
+      "mode": "dragon",
+      "skill": "초월 · 빙하룡 대강림"
+    },
+    "NQR": {
+      "name": "쌍태양의 석궁",
+      "mode": "dragon",
+      "skill": "초월 · 쌍룡 대태양포"
+    },
+    "BNQ": {
+      "name": "별무리의 지팡이",
+      "mode": "dragon",
+      "skill": "초월 · 별룡 대소환"
+    },
+    "KNP": {
+      "name": "생명의 왕홀",
+      "mode": "heal",
+      "skill": "초월 · 생명의 대새벽"
+    },
+    "BKR": {
+      "name": "심판의 성포",
+      "mode": "pierce",
+      "skill": "초월 · 최후의 대심판선"
+    },
+    "BBP": {
+      "name": "서리의 성검의 성유물",
+      "mode": "freeze",
+      "skill": "초월 · 빙성의 형벌"
+    },
+    "BBR": {
+      "name": "천공의 심판관의 성유물",
+      "mode": "pierce",
+      "skill": "초월 · 천공의 단죄"
+    },
+    "BKK": {
+      "name": "생명의 성좌의 성유물",
+      "mode": "heal",
+      "skill": "초월 · 생명의 성좌"
+    },
+    "BKP": {
+      "name": "영겁의 성자의 성유물",
+      "mode": "ward",
+      "skill": "초월 · 영겁의 방벽"
+    },
+    "BNN": {
+      "name": "황금의 예언자의 성유물",
+      "mode": "gold",
+      "skill": "초월 · 황금의 계시"
+    },
+    "BNP": {
+      "name": "성운의 지휘관의 성유물",
+      "mode": "nova",
+      "skill": "초월 · 성운 대붕괴"
+    },
+    "BPQ": {
+      "name": "질풍의 대마도사의 성유물",
+      "mode": "chain",
+      "skill": "초월 · 천공의 뇌광"
+    },
+    "BPR": {
+      "name": "성역의 용왕의 성유물",
+      "mode": "dragon",
+      "skill": "초월 · 성역룡 소환"
+    },
+    "BQQ": {
+      "name": "태초의 수호신의 성유물",
+      "mode": "ward",
+      "skill": "초월 · 태초의 결계"
+    },
+    "BQR": {
+      "name": "빙하의 황제의 성유물",
+      "mode": "freeze",
+      "skill": "초월 · 절대 영도"
+    },
+    "KKN": {
+      "name": "여명의 용제의 성유물",
+      "mode": "dragon",
+      "skill": "초월 · 여명룡 강림"
+    },
+    "KKP": {
+      "name": "은하의 기사왕의 성유물",
+      "mode": "chain",
+      "skill": "초월 · 은하 번개"
+    },
+    "KKQ": {
+      "name": "태양의 재판관의 성유물",
+      "mode": "pierce",
+      "skill": "초월 · 태양의 단죄"
+    },
+    "KKR": {
+      "name": "영혼의 치유왕의 성유물",
+      "mode": "heal",
+      "skill": "초월 · 영혼의 새벽"
+    },
+    "KNQ": {
+      "name": "황금의 성주의 성유물",
+      "mode": "gold",
+      "skill": "초월 · 황금 심판"
+    },
+    "KNR": {
+      "name": "별빛의 지휘왕의 성유물",
+      "mode": "nova",
+      "skill": "초월 · 별빛 종말"
+    },
+    "KPQ": {
+      "name": "폭풍의 성왕의 성유물",
+      "mode": "chain",
+      "skill": "초월 · 폭풍의 왕좌"
+    },
+    "KQR": {
+      "name": "용들의 대군주의 성유물",
+      "mode": "dragon",
+      "skill": "초월 · 삼룡의 맹세"
+    },
+    "NNP": {
+      "name": "천상의 방패의 성유물",
+      "mode": "ward",
+      "skill": "초월 · 천상의 요새"
+    },
+    "NNR": {
+      "name": "태양의 대여왕의 성유물",
+      "mode": "nova",
+      "skill": "초월 · 태양계 창조"
+    }
+  },
+  "difficulties": [
+    {
+      "name": "이야기",
+      "hp": 0.8,
+      "atk": 0.75,
+      "armor": 0.8,
+      "count": 0.85,
+      "drop": 0.25,
+      "moves": 2
+    },
+    {
+      "name": "일반",
+      "hp": 1,
+      "atk": 1,
+      "armor": 1,
+      "count": 1,
+      "drop": 0.35,
+      "moves": 1
+    },
+    {
+      "name": "어려움",
+      "hp": 1.25,
+      "atk": 1.2,
+      "armor": 1.15,
+      "count": 1.15,
+      "drop": 0.4,
+      "moves": 0
+    },
+    {
+      "name": "악몽",
+      "hp": 1.55,
+      "atk": 1.45,
+      "armor": 1.3,
+      "count": 1.3,
+      "drop": 0.45,
+      "moves": -1
+    },
+    {
+      "name": "신화",
+      "hp": 1.9,
+      "atk": 1.75,
+      "armor": 1.5,
+      "count": 1.5,
+      "drop": 0.5,
+      "moves": -1
+    }
+  ],
+  "mythic_traits": {
+    "BNR": {
+      "race": "dragon",
+      "role": "dps"
+    },
+    "BKQ": {
+      "race": "celestial",
+      "role": "dps"
+    },
+    "KPR": {
+      "race": "royal",
+      "role": "tank"
+    },
+    "NNN": {
+      "race": "arcane",
+      "role": "dps"
+    },
+    "QQQ": {
+      "race": "celestial",
+      "role": "dps"
+    },
+    "PPP": {
+      "race": "royal",
+      "role": "dps"
+    },
+    "RRR": {
+      "race": "celestial",
+      "role": "dps"
+    },
+    "BBB": {
+      "race": "celestial",
+      "role": "dps"
+    },
+    "KKK": {
+      "race": "royal",
+      "role": "tank"
+    },
+    "PPR": {
+      "race": "royal",
+      "role": "dps"
+    },
+    "PQQ": {
+      "race": "royal",
+      "role": "dps"
+    },
+    "BPP": {
+      "race": "spirit",
+      "role": "support"
+    },
+    "NPP": {
+      "race": "arcane",
+      "role": "dps"
+    },
+    "KPP": {
+      "race": "celestial",
+      "role": "support"
+    },
+    "PRR": {
+      "race": "celestial",
+      "role": "tank"
+    },
+    "BRR": {
+      "race": "arcane",
+      "role": "dps"
+    },
+    "NRR": {
+      "race": "dragon",
+      "role": "dps"
+    },
+    "QRR": {
+      "race": "celestial",
+      "role": "dps"
+    },
+    "KRR": {
+      "race": "royal",
+      "role": "tank"
+    },
+    "BBN": {
+      "race": "spirit",
+      "role": "control"
+    },
+    "BBQ": {
+      "race": "spirit",
+      "role": "control"
+    },
+    "BBK": {
+      "race": "spirit",
+      "role": "control"
+    },
+    "NNQ": {
+      "race": "arcane",
+      "role": "dps"
+    },
+    "KNN": {
+      "race": "spirit",
+      "role": "support"
+    },
+    "KQQ": {
+      "race": "celestial",
+      "role": "dps"
+    },
+    "BKN": {
+      "race": "dragon",
+      "role": "dps"
+    },
+    "NQR": {
+      "race": "dragon",
+      "role": "dps"
+    },
+    "BNQ": {
+      "race": "dragon",
+      "role": "dps"
+    },
+    "KNP": {
+      "race": "spirit",
+      "role": "support"
+    },
+    "BKR": {
+      "race": "celestial",
+      "role": "dps"
+    },
+    "BBP": {
+      "race": "spirit",
+      "role": "control"
+    },
+    "BBR": {
+      "race": "celestial",
+      "role": "dps"
+    },
+    "BKK": {
+      "race": "spirit",
+      "role": "support"
+    },
+    "BKP": {
+      "race": "royal",
+      "role": "tank"
+    },
+    "BNN": {
+      "race": "royal",
+      "role": "dps"
+    },
+    "BNP": {
+      "race": "celestial",
+      "role": "dps"
+    },
+    "BPQ": {
+      "race": "arcane",
+      "role": "dps"
+    },
+    "BPR": {
+      "race": "dragon",
+      "role": "dps"
+    },
+    "BQQ": {
+      "race": "celestial",
+      "role": "tank"
+    },
+    "BQR": {
+      "race": "spirit",
+      "role": "control"
+    },
+    "KKN": {
+      "race": "dragon",
+      "role": "dps"
+    },
+    "KKP": {
+      "race": "arcane",
+      "role": "dps"
+    },
+    "KKQ": {
+      "race": "celestial",
+      "role": "dps"
+    },
+    "KKR": {
+      "race": "spirit",
+      "role": "support"
+    },
+    "KNQ": {
+      "race": "royal",
+      "role": "dps"
+    },
+    "KNR": {
+      "race": "celestial",
+      "role": "dps"
+    },
+    "KPQ": {
+      "race": "arcane",
+      "role": "dps"
+    },
+    "KQR": {
+      "race": "dragon",
+      "role": "dps"
+    },
+    "NNP": {
+      "race": "celestial",
+      "role": "tank"
+    },
+    "NNR": {
+      "race": "celestial",
+      "role": "dps"
+    }
+  },
+  "mythic_synergies": [
+    {
+      "id": "race_celestial_2",
+      "name": "별빛 서약",
+      "kind": "race",
+      "race": "celestial",
+      "count": 2,
+      "bonus": {
+        "ult": 0.08
+      },
+      "condition": "천상 신화 2명 (3명 미만)"
+    },
+    {
+      "id": "race_celestial_3",
+      "name": "천상의 합창",
+      "kind": "race",
+      "race": "celestial",
+      "count": 3,
+      "bonus": {
+        "ult": 0.18
+      },
+      "condition": "천상 신화 3명"
+    },
+    {
+      "id": "race_dragon_2",
+      "name": "용혈의 맹세",
+      "kind": "race",
+      "race": "dragon",
+      "count": 2,
+      "bonus": {
+        "atk": 0.07
+      },
+      "condition": "용족 신화 2명 (3명 미만)"
+    },
+    {
+      "id": "race_dragon_3",
+      "name": "삼룡의 왕좌",
+      "kind": "race",
+      "race": "dragon",
+      "count": 3,
+      "bonus": {
+        "atk": 0.16
+      },
+      "condition": "용족 신화 3명"
+    },
+    {
+      "id": "race_arcane_2",
+      "name": "마력 공명",
+      "kind": "race",
+      "race": "arcane",
+      "count": 2,
+      "bonus": {
+        "ult": 0.07
+      },
+      "condition": "마도 신화 2명 (3명 미만)"
+    },
+    {
+      "id": "race_arcane_3",
+      "name": "무한의 마도회",
+      "kind": "race",
+      "race": "arcane",
+      "count": 3,
+      "bonus": {
+        "ult": 0.17
+      },
+      "condition": "마도 신화 3명"
+    },
+    {
+      "id": "race_royal_2",
+      "name": "왕실의 수호",
+      "kind": "race",
+      "race": "royal",
+      "count": 2,
+      "bonus": {
+        "hp": 0.08
+      },
+      "condition": "왕족 신화 2명 (3명 미만)"
+    },
+    {
+      "id": "race_royal_3",
+      "name": "황금 왕조",
+      "kind": "race",
+      "race": "royal",
+      "count": 3,
+      "bonus": {
+        "hp": 0.18
+      },
+      "condition": "왕족 신화 3명"
+    },
+    {
+      "id": "race_spirit_2",
+      "name": "정령의 숨결",
+      "kind": "race",
+      "race": "spirit",
+      "count": 2,
+      "bonus": {
+        "hp": 0.09
+      },
+      "condition": "정령 신화 2명 (3명 미만)"
+    },
+    {
+      "id": "race_spirit_3",
+      "name": "영혼의 성역",
+      "kind": "race",
+      "race": "spirit",
+      "count": 3,
+      "bonus": {
+        "hp": 0.19
+      },
+      "condition": "정령 신화 3명"
+    },
+    {
+      "id": "role_00",
+      "name": "불멸의 삼각성",
+      "kind": "role",
+      "roles": [
+        "tank",
+        "tank",
+        "tank"
+      ],
+      "bonus": {
+        "hp": 0.2,
+        "armor": 12
+      },
+      "condition": "탱커 + 탱커 + 탱커"
+    },
+    {
+      "id": "role_01",
+      "name": "철벽의 창",
+      "kind": "role",
+      "roles": [
+        "dps",
+        "tank",
+        "tank"
+      ],
+      "bonus": {
+        "hp": 0.12,
+        "atk": 0.1
+      },
+      "condition": "딜러 + 탱커 + 탱커"
+    },
+    {
+      "id": "role_02",
+      "name": "영원의 방벽",
+      "kind": "role",
+      "roles": [
+        "support",
+        "tank",
+        "tank"
+      ],
+      "bonus": {
+        "hp": 0.18,
+        "armor": 8
+      },
+      "condition": "힐러 + 탱커 + 탱커"
+    },
+    {
+      "id": "role_03",
+      "name": "서리 철옹성",
+      "kind": "role",
+      "roles": [
+        "control",
+        "tank",
+        "tank"
+      ],
+      "bonus": {
+        "armor": 16,
+        "ult": 0.08
+      },
+      "condition": "제어 + 탱커 + 탱커"
+    },
+    {
+      "id": "role_04",
+      "name": "왕실 돌격대",
+      "kind": "role",
+      "roles": [
+        "dps",
+        "dps",
+        "tank"
+      ],
+      "bonus": {
+        "atk": 0.16,
+        "hp": 0.06
+      },
+      "condition": "딜러 + 딜러 + 탱커"
+    },
+    {
+      "id": "role_05",
+      "name": "완벽한 기사단",
+      "kind": "role",
+      "roles": [
+        "dps",
+        "support",
+        "tank"
+      ],
+      "bonus": {
+        "atk": 0.1,
+        "hp": 0.1,
+        "ult": 0.08
+      },
+      "condition": "딜러 + 힐러 + 탱커"
+    },
+    {
+      "id": "role_06",
+      "name": "심판의 진형",
+      "kind": "role",
+      "roles": [
+        "control",
+        "dps",
+        "tank"
+      ],
+      "bonus": {
+        "atk": 0.12,
+        "ult": 0.12
+      },
+      "condition": "제어 + 딜러 + 탱커"
+    },
+    {
+      "id": "role_07",
+      "name": "생명의 방패",
+      "kind": "role",
+      "roles": [
+        "support",
+        "support",
+        "tank"
+      ],
+      "bonus": {
+        "hp": 0.18,
+        "ult": 0.1
+      },
+      "condition": "힐러 + 힐러 + 탱커"
+    },
+    {
+      "id": "role_08",
+      "name": "시간의 요새",
+      "kind": "role",
+      "roles": [
+        "control",
+        "support",
+        "tank"
+      ],
+      "bonus": {
+        "hp": 0.14,
+        "armor": 10
+      },
+      "condition": "제어 + 힐러 + 탱커"
+    },
+    {
+      "id": "role_09",
+      "name": "절대 방위선",
+      "kind": "role",
+      "roles": [
+        "control",
+        "control",
+        "tank"
+      ],
+      "bonus": {
+        "armor": 14,
+        "ult": 0.14
+      },
+      "condition": "제어 + 제어 + 탱커"
+    },
+    {
+      "id": "role_10",
+      "name": "종말의 포화",
+      "kind": "role",
+      "roles": [
+        "dps",
+        "dps",
+        "dps"
+      ],
+      "bonus": {
+        "atk": 0.2,
+        "ult": 0.08
+      },
+      "condition": "딜러 + 딜러 + 딜러"
+    },
+    {
+      "id": "role_11",
+      "name": "빛의 포화",
+      "kind": "role",
+      "roles": [
+        "dps",
+        "dps",
+        "support"
+      ],
+      "bonus": {
+        "atk": 0.14,
+        "hp": 0.08
+      },
+      "condition": "딜러 + 딜러 + 힐러"
+    },
+    {
+      "id": "role_12",
+      "name": "폭풍의 처형",
+      "kind": "role",
+      "roles": [
+        "control",
+        "dps",
+        "dps"
+      ],
+      "bonus": {
+        "atk": 0.12,
+        "ult": 0.17
+      },
+      "condition": "제어 + 딜러 + 딜러"
+    },
+    {
+      "id": "role_13",
+      "name": "축복의 검",
+      "kind": "role",
+      "roles": [
+        "dps",
+        "support",
+        "support"
+      ],
+      "bonus": {
+        "atk": 0.12,
+        "hp": 0.14
+      },
+      "condition": "딜러 + 힐러 + 힐러"
+    },
+    {
+      "id": "role_14",
+      "name": "별의 연회",
+      "kind": "role",
+      "roles": [
+        "control",
+        "dps",
+        "support"
+      ],
+      "bonus": {
+        "atk": 0.08,
+        "hp": 0.08,
+        "ult": 0.14
+      },
+      "condition": "제어 + 딜러 + 힐러"
+    },
+    {
+      "id": "role_15",
+      "name": "빙성의 사냥",
+      "kind": "role",
+      "roles": [
+        "control",
+        "control",
+        "dps"
+      ],
+      "bonus": {
+        "atk": 0.1,
+        "ult": 0.2
+      },
+      "condition": "제어 + 제어 + 딜러"
+    },
+    {
+      "id": "role_16",
+      "name": "생명의 합창",
+      "kind": "role",
+      "roles": [
+        "support",
+        "support",
+        "support"
+      ],
+      "bonus": {
+        "hp": 0.23,
+        "ult": 0.1
+      },
+      "condition": "힐러 + 힐러 + 힐러"
+    },
+    {
+      "id": "role_17",
+      "name": "영원의 샘",
+      "kind": "role",
+      "roles": [
+        "control",
+        "support",
+        "support"
+      ],
+      "bonus": {
+        "hp": 0.16,
+        "ult": 0.14
+      },
+      "condition": "제어 + 힐러 + 힐러"
+    },
+    {
+      "id": "role_18",
+      "name": "고요한 별자리",
+      "kind": "role",
+      "roles": [
+        "control",
+        "control",
+        "support"
+      ],
+      "bonus": {
+        "hp": 0.1,
+        "ult": 0.18
+      },
+      "condition": "제어 + 제어 + 힐러"
+    },
+    {
+      "id": "role_19",
+      "name": "시간의 지배자",
+      "kind": "role",
+      "roles": [
+        "control",
+        "control",
+        "control"
+      ],
+      "bonus": {
+        "ult": 0.24,
+        "armor": 6
+      },
+      "condition": "제어 + 제어 + 제어"
+    }
+  ],
+  "race_names": {
+    "celestial": "천상",
+    "dragon": "용족",
+    "arcane": "마도",
+    "royal": "왕족",
+    "spirit": "정령"
+  },
+  "role_names": {
+    "tank": "탱커",
+    "dps": "딜러",
+    "support": "힐러",
+    "control": "제어"
+  },
+  "doctrines": [
+    {
+      "id": "standard",
+      "name": "균형 진형",
+      "bonus": {},
+      "desc": "기본 효과, 페널티 없음"
+    },
+    {
+      "id": "iron",
+      "name": "철벽 진형",
+      "bonus": {
+        "armor": 18,
+        "hp": 0.12,
+        "atk": -0.12
+      },
+      "desc": "방어 +180 · HP +12% · 공격 -12%"
+    },
+    {
+      "id": "charge",
+      "name": "돌격 진형",
+      "bonus": {
+        "melee_atk": 0.22,
+        "move": 0.2,
+        "armor": -8
+      },
+      "desc": "근접 공격 +22% · 이동 +20% · 방어 -80"
+    },
+    {
+      "id": "volley",
+      "name": "집중 포격",
+      "bonus": {
+        "ranged_atk": 0.22,
+        "range": 0.12,
+        "hp": -0.1
+      },
+      "desc": "원거리 공격 +22% · 사거리 +12% · HP -10%"
+    },
+    {
+      "id": "arcane",
+      "name": "마력 진형",
+      "bonus": {
+        "spell": 0.28,
+        "atk": -0.12
+      },
+      "desc": "스킬 위력 +28% · 공격 -12%"
+    },
+    {
+      "id": "focus",
+      "name": "집중 수련",
+      "bonus": {
+        "discount": 1,
+        "spell": -0.12
+      },
+      "desc": "스킬 비용 -1 · 스킬 위력 -12%"
+    },
+    {
+      "id": "rapid",
+      "name": "속사 진형",
+      "bonus": {
+        "rate": 0.2,
+        "atk": -0.09
+      },
+      "desc": "공격 속도 +20% · 공격 -9%"
+    },
+    {
+      "id": "assassin",
+      "name": "암습 진형",
+      "bonus": {
+        "crit": 0.14,
+        "hp": -0.1
+      },
+      "desc": "치명타 +14%p · HP -10%"
+    },
+    {
+      "id": "bastion",
+      "name": "성채 수비",
+      "bonus": {
+        "guard": 0.22,
+        "atk": -0.12
+      },
+      "desc": "성벽 피해 -22% · 공격 -12%"
+    },
+    {
+      "id": "vital",
+      "name": "생명 진형",
+      "bonus": {
+        "hp": 0.24,
+        "rate": -0.1
+      },
+      "desc": "HP +24% · 공격 속도 -10%"
+    },
+    {
+      "id": "hunt",
+      "name": "사냥 진형",
+      "bonus": {
+        "pierce": 15,
+        "hp": -0.1
+      },
+      "desc": "관통 +150 · HP -10%"
+    },
+    {
+      "id": "skirmish",
+      "name": "유격 진형",
+      "bonus": {
+        "dodge": 0.1,
+        "move": 0.15,
+        "atk": -0.1
+      },
+      "desc": "회피 +10%p · 근접 이동 +15% · 공격 -10%"
+    }
+  ],
+  "joint_skills": [
+    {
+      "id": "joint1",
+      "pair": [
+        "BNR",
+        "BKQ"
+      ],
+      "name": "천룡의 별폭풍",
+      "mode": "nova",
+      "mythic_only": false,
+      "fx_index": 0,
+      "fx_color": "ffd477"
+    },
+    {
+      "id": "joint2",
+      "pair": [
+        "KPR",
+        "KKK"
+      ],
+      "name": "불멸의 왕성",
+      "mode": "ward",
+      "mythic_only": false,
+      "fx_index": 1,
+      "fx_color": "f9df96"
+    },
+    {
+      "id": "joint3",
+      "pair": [
+        "NNN",
+        "BNQ"
+      ],
+      "name": "천둥의 성운",
+      "mode": "chain",
+      "mythic_only": false,
+      "fx_index": 2,
+      "fx_color": "8bdcff"
+    },
+    {
+      "id": "joint4",
+      "pair": [
+        "QQQ",
+        "BBB"
+      ],
+      "name": "은하 유성우",
+      "mode": "nova",
+      "mythic_only": false,
+      "fx_index": 3,
+      "fx_color": "d3a3ff"
+    },
+    {
+      "id": "joint5",
+      "pair": [
+        "BBN",
+        "BKN"
+      ],
+      "name": "빙룡의 시간감옥",
+      "mode": "freeze",
+      "mythic_only": false,
+      "fx_index": 4,
+      "fx_color": "9ee9ff"
+    },
+    {
+      "id": "joint6",
+      "pair": [
+        "PPP",
+        "PQQ"
+      ],
+      "name": "황금별의 축복",
+      "mode": "heal",
+      "mythic_only": false,
+      "fx_index": 5,
+      "fx_color": "f4ce68"
+    },
+    {
+      "id": "joint7",
+      "pair": [
+        "RRR",
+        "QRR"
+      ],
+      "name": "쌍태양 관통포",
+      "mode": "pierce",
+      "mythic_only": false,
+      "fx_index": 6,
+      "fx_color": "ffb36d"
+    },
+    {
+      "id": "joint8",
+      "pair": [
+        "BBQ",
+        "BBK"
+      ],
+      "name": "달의 시간정지",
+      "mode": "freeze",
+      "mythic_only": false,
+      "fx_index": 7,
+      "fx_color": "b4b8ff"
+    },
+    {
+      "id": "joint9",
+      "pair": [
+        "KNN",
+        "KNP"
+      ],
+      "name": "생명의 기사단",
+      "mode": "heal",
+      "mythic_only": false,
+      "fx_index": 8,
+      "fx_color": "9fe9b8"
+    },
+    {
+      "id": "joint10",
+      "pair": [
+        "NRR",
+        "NQR"
+      ],
+      "name": "쌍룡의 포효",
+      "mode": "chain",
+      "mythic_only": false,
+      "fx_index": 9,
+      "fx_color": "84d9ff"
+    },
+    {
+      "id": "joint11",
+      "pair": [
+        "KRR",
+        "KQQ"
+      ],
+      "name": "성운 방벽",
+      "mode": "ward",
+      "mythic_only": false,
+      "fx_index": 10,
+      "fx_color": "e5cc91"
+    },
+    {
+      "id": "joint12",
+      "pair": [
+        "BNR",
+        "BPR"
+      ],
+      "name": "성역룡의 심판",
+      "mode": "nova",
+      "mythic_only": true,
+      "fx_index": 11,
+      "fx_color": "f0a8ff"
+    }
+  ],
+  "kingdom_evolutions": [
+    {
+      "id": "citadel",
+      "name": "강철의 성채",
+      "desc": "모든 성벽 최대 HP +15%, 방어 +50",
+      "color": "82b7e5"
+    },
+    {
+      "id": "palace",
+      "name": "천상의 왕궁",
+      "desc": "왕궁 최대 HP +1000, 즉시 1000 회복",
+      "color": "f2d389"
+    },
+    {
+      "id": "gold",
+      "name": "황금 제국",
+      "desc": "체인 골드 생산 +12%",
+      "color": "ffd66b"
+    },
+    {
+      "id": "mana",
+      "name": "마력 왕국",
+      "desc": "체인 마나 생산 +12%",
+      "color": "b38cf5"
+    },
+    {
+      "id": "war",
+      "name": "태양 기사단",
+      "desc": "전체 전투 병사 공격력 +8%",
+      "color": "ee9770"
+    },
+    {
+      "id": "life",
+      "name": "생명의 성역",
+      "desc": "전체 병사 최대 HP +10%",
+      "color": "8bd6ac"
+    },
+    {
+      "id": "planning",
+      "name": "왕립 전략원",
+      "desc": "매 웨이브 이동 +1 (최대 +2)",
+      "color": "80d6df"
+    }
+  ]
+}
