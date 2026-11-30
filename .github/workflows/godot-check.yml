@@ -66,6 +66,20 @@ jobs:
           name: ChessInfinity-R38-Windows-x64
           path: dist/ChessInfinity_R38.exe
           if-no-files-found: error
+      - name: Capture the menu, codex, board, summon and battle in Godot
+        run: |
+          if [ -z "$(fc-list :lang=ko | head -n 1)" ]; then
+            sudo apt-get update -qq
+            sudo apt-get install -y fonts-noto-cjk
+          fi
+          timeout 120 xvfb-run -a "$GODOT" --audio-driver Dummy --path . --script res://tests/r38_capture.gd 2>&1 | tee ci-logs/screens.log
+          if grep -E 'SCRIPT ERROR|Parse Error|Failed loading resource|ERROR:' ci-logs/screens.log; then exit 1; fi
+          test "$(ls dist/screens/*.png | wc -l)" -eq 5
+      - name: Save screenshots
+        uses: actions/upload-artifact@v4
+        with:
+          name: ChessInfinity-R38-Screens
+          path: dist/screens/
       - name: Save logs
         if: always()
         uses: actions/upload-artifact@v4
@@ -73,3 +87,23 @@ jobs:
           name: godot-check-logs
           path: ci-logs/
 
+
+  windows-smoke:
+    needs: headless
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: ChessInfinity-R38-Windows-x64
+          path: game
+      - name: Boot the exported Windows game
+        shell: pwsh
+        run: |
+          $log = Join-Path $env:RUNNER_TEMP 'chess-r38-boot.log'
+          $process = Start-Process -FilePath '.\game\ChessInfinity_R38.exe' -ArgumentList @('--headless','--quit-after','90','--log-file', $log) -PassThru
+          if (-not $process.WaitForExit(120000)) { $process.Kill(); throw 'Game did not exit after boot' }
+          if ($process.ExitCode -ne 0) { throw "Game exited with code $($process.ExitCode)" }
+          $output = Get-Content -LiteralPath $log -Raw
+          Write-Host $output
+          if ($output -notmatch 'Godot Engine' -or $output -match 'SCRIPT ERROR|Parse Error|Failed loading resource|ERROR:') { throw 'Game boot log contains errors' }
