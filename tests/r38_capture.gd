@@ -16,6 +16,7 @@ func run():
 	output=ProjectSettings.globalize_path("res://dist/screens")
 	assert(DirAccess.make_dir_recursive_absolute(output) == OK)
 	host=load("res://scenes/main.tscn").instantiate()
+	host.muted=true
 	root.add_child(host)
 	await process_frame
 	host.g.simulation_mode=true
@@ -42,4 +43,6 @@ func run():
 	host.field_drop=190
 	await capture("05-battle")
 	host.queue_free()
+	await process_frame
+	await process_frame
 	quit()
