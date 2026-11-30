@@ -38,6 +38,15 @@ jobs:
           for test in r32_mythic r33_academy r35_siege_chapters r36_visual r37_mythic_theatre r38_crown r38_board; do
             check "$test" --script "res://tests/${test}_smoke.gd"
           done
+      - name: Package ready-to-open project
+        run: |
+          mkdir -p dist
+          zip -q -r dist/ChessInfinity_R38_Godot.zip project.godot export_presets.cfg scripts scenes tests assets README.md -x '*.import' '*.uid'
+      - name: Save ready-to-open project
+        uses: actions/upload-artifact@v4
+        with:
+          name: ChessInfinity-R38-Godot
+          path: dist/ChessInfinity_R38_Godot.zip
       - name: Export Windows x64
         if: success()
         run: |
@@ -45,7 +54,7 @@ jobs:
           curl -fL --retry 3 -o /tmp/templates.tpz https://github.com/godotengine/godot/releases/download/4.3-stable/Godot_v4.3-stable_export_templates.tpz
           template_dir="$HOME/.local/share/godot/export_templates/4.3.stable"
           mkdir -p "$template_dir" dist
-          unzip -q -j /tmp/templates.tpz templates/windows_release_x86_64.exe -d "$template_dir"
+          unzip -q -j /tmp/templates.tpz templates/windows_release_x86_64.exe templates/windows_debug_x86_64.exe -d "$template_dir"
           "$GODOT" --headless --path . --export-release 'Windows Full Edition' dist/ChessInfinity_R38.exe 2>&1 | tee ci-logs/windows-export.log
           if grep -E 'SCRIPT ERROR|ERROR:' ci-logs/windows-export.log; then exit 1; fi
           test -s dist/ChessInfinity_R38.exe
@@ -55,7 +64,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: ChessInfinity-R38-Windows-x64
-          path: dist/
+          path: dist/ChessInfinity_R38.exe
           if-no-files-found: error
       - name: Save logs
         if: always()
@@ -63,3 +72,4 @@ jobs:
         with:
           name: godot-check-logs
           path: ci-logs/
+
